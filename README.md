@@ -1,1 +1,2 @@
-npm install -g http-server
+instalar: npm install -g http-server
+Rodar:http-server

@@ -1,0 +1,22 @@
+ body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+/* button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+} */
+
+    #resultado {
+      margin-top: 20px;
+      font-size: 18px;
+      color: green;
+    }
+    .form-control{
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+}

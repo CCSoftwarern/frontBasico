@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teste API</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container-sm text-center mb-3">
+        <h3>Consumindo API</h3>
+        <div class="mb-3">
+            <input type="text" class="form-control" id="inputNome" placeholder="Digite seu nome" required>
+        </div>
+
+        <button class="btn btn-primary" onclick="chamarApi()">Enviar para API</button>
+
+
+    </div>
+    <div class="mt-4 container-sm">
+        <ul id="listaLogs" class="list-group"></ul>
+
+    </div>
+
+    <!-- <div id="resultado"></div> -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
